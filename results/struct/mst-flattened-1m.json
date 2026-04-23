@@ -1,0 +1,27 @@
+loading fixture mst-flattened-1000000-42 ...
+sampling 500 Get calls...
+sampling 50 List calls...
+{
+  "backend": "mst",
+  "profile": "flattened",
+  "scale": 1000000,
+  "seed": 42,
+  "total_blocks": 9402487,
+  "total_block_bytes": 6016531089,
+  "block_size_p50": 540,
+  "block_size_p95": 1546,
+  "block_size_p99": 2156,
+  "block_size_max": 4359,
+  "get_samples": 500,
+  "get_depth_p50": 10,
+  "get_depth_p95": 10,
+  "get_depth_p99": 10,
+  "get_depth_max": 10,
+  "get_depth_mean": 9.672,
+  "list_samples": 50,
+  "list_blocks_p50": 286,
+  "list_blocks_p95": 286,
+  "list_blocks_p99": 286,
+  "list_blocks_mean": 286,
+  "list_limit": 1000
+}

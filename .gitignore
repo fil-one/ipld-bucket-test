@@ -1,0 +1,37 @@
+# Build output
+/bench
+/ipld-bucket-test
+*.exe
+*.test
+*.out
+
+# Go workspace & coverage
+go.work
+go.work.sum
+*.cover
+coverage.*
+
+# Benchmark artifacts — large, regeneratable
+/fixtures/*
+!/fixtures/.gitkeep
+
+# Results: committed JSON is REPORT.md's evidence base. Pilot directory is
+# early-exploration data not referenced by the report.
+/results/*
+!/results/.gitkeep
+!/results/small.json
+!/results/medium.json
+!/results/struct/
+/results/pilot/
+
+/profiles/*
+!/profiles/.gitkeep
+
+# Local build output
+/bin/
+
+# Editor
+.idea/
+.vscode/
+*.swp
+.DS_Store

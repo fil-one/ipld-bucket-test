@@ -1,0 +1,349 @@
+scenarios:
+  - name: pail-nested-s3-get-sim_net-none
+    backend: pail
+    profile: nested-s3
+    scale: 1000000
+    seed: 42
+    operation: get
+    op_samples: 1000
+    latency:
+      read_base_ms: 1.0
+      read_jitter_ms: 1.0
+      write_base_ms: 1.0
+      write_jitter_ms: 1.0
+      distribution: uniform
+  - name: pail-nested-s3-get-sim_net-large
+    backend: pail
+    profile: nested-s3
+    scale: 1000000
+    seed: 42
+    operation: get
+    op_samples: 1000
+    latency:
+      read_base_ms: 1.0
+      read_jitter_ms: 1.0
+      write_base_ms: 1.0
+      write_jitter_ms: 1.0
+      distribution: uniform
+    cache:
+      target_hit_ratio: 0.9
+      size_blocks: 2000
+  - name: pail-nested-s3-list-sim_net-none
+    backend: pail
+    profile: nested-s3
+    scale: 1000000
+    seed: 42
+    operation: list
+    op_samples: 100
+    latency:
+      read_base_ms: 1.0
+      read_jitter_ms: 1.0
+      write_base_ms: 1.0
+      write_jitter_ms: 1.0
+      distribution: uniform
+  - name: pail-nested-s3-list-sim_net-large
+    backend: pail
+    profile: nested-s3
+    scale: 1000000
+    seed: 42
+    operation: list
+    op_samples: 100
+    latency:
+      read_base_ms: 1.0
+      read_jitter_ms: 1.0
+      write_base_ms: 1.0
+      write_jitter_ms: 1.0
+      distribution: uniform
+    cache:
+      target_hit_ratio: 0.9
+      size_blocks: 2000
+  - name: pail-nested-s3-put-sim_net-none
+    backend: pail
+    profile: nested-s3
+    scale: 1000000
+    seed: 42
+    operation: put
+    op_samples: 1000
+    latency:
+      read_base_ms: 1.0
+      read_jitter_ms: 1.0
+      write_base_ms: 1.0
+      write_jitter_ms: 1.0
+      distribution: uniform
+  - name: pail-nested-s3-put-sim_net-large
+    backend: pail
+    profile: nested-s3
+    scale: 1000000
+    seed: 42
+    operation: put
+    op_samples: 1000
+    latency:
+      read_base_ms: 1.0
+      read_jitter_ms: 1.0
+      write_base_ms: 1.0
+      write_jitter_ms: 1.0
+      distribution: uniform
+    cache:
+      target_hit_ratio: 0.9
+      size_blocks: 2000
+  - name: pail-flattened-get-sim_net-none
+    backend: pail
+    profile: flattened
+    scale: 1000000
+    seed: 42
+    operation: get
+    op_samples: 1000
+    latency:
+      read_base_ms: 1.0
+      read_jitter_ms: 1.0
+      write_base_ms: 1.0
+      write_jitter_ms: 1.0
+      distribution: uniform
+  - name: pail-flattened-get-sim_net-large
+    backend: pail
+    profile: flattened
+    scale: 1000000
+    seed: 42
+    operation: get
+    op_samples: 1000
+    latency:
+      read_base_ms: 1.0
+      read_jitter_ms: 1.0
+      write_base_ms: 1.0
+      write_jitter_ms: 1.0
+      distribution: uniform
+    cache:
+      target_hit_ratio: 0.9
+      size_blocks: 2000
+  - name: pail-flattened-list-sim_net-none
+    backend: pail
+    profile: flattened
+    scale: 1000000
+    seed: 42
+    operation: list
+    op_samples: 100
+    latency:
+      read_base_ms: 1.0
+      read_jitter_ms: 1.0
+      write_base_ms: 1.0
+      write_jitter_ms: 1.0
+      distribution: uniform
+  - name: pail-flattened-list-sim_net-large
+    backend: pail
+    profile: flattened
+    scale: 1000000
+    seed: 42
+    operation: list
+    op_samples: 100
+    latency:
+      read_base_ms: 1.0
+      read_jitter_ms: 1.0
+      write_base_ms: 1.0
+      write_jitter_ms: 1.0
+      distribution: uniform
+    cache:
+      target_hit_ratio: 0.9
+      size_blocks: 2000
+  - name: pail-flattened-put-sim_net-none
+    backend: pail
+    profile: flattened
+    scale: 1000000
+    seed: 42
+    operation: put
+    op_samples: 1000
+    latency:
+      read_base_ms: 1.0
+      read_jitter_ms: 1.0
+      write_base_ms: 1.0
+      write_jitter_ms: 1.0
+      distribution: uniform
+  - name: pail-flattened-put-sim_net-large
+    backend: pail
+    profile: flattened
+    scale: 1000000
+    seed: 42
+    operation: put
+    op_samples: 1000
+    latency:
+      read_base_ms: 1.0
+      read_jitter_ms: 1.0
+      write_base_ms: 1.0
+      write_jitter_ms: 1.0
+      distribution: uniform
+    cache:
+      target_hit_ratio: 0.9
+      size_blocks: 2000
+  - name: mst-nested-s3-get-sim_net-none
+    backend: mst
+    profile: nested-s3
+    scale: 1000000
+    seed: 42
+    operation: get
+    op_samples: 1000
+    latency:
+      read_base_ms: 1.0
+      read_jitter_ms: 1.0
+      write_base_ms: 1.0
+      write_jitter_ms: 1.0
+      distribution: uniform
+  - name: mst-nested-s3-get-sim_net-large
+    backend: mst
+    profile: nested-s3
+    scale: 1000000
+    seed: 42
+    operation: get
+    op_samples: 1000
+    latency:
+      read_base_ms: 1.0
+      read_jitter_ms: 1.0
+      write_base_ms: 1.0
+      write_jitter_ms: 1.0
+      distribution: uniform
+    cache:
+      target_hit_ratio: 0.9
+      size_blocks: 2000
+  - name: mst-nested-s3-list-sim_net-none
+    backend: mst
+    profile: nested-s3
+    scale: 1000000
+    seed: 42
+    operation: list
+    op_samples: 100
+    latency:
+      read_base_ms: 1.0
+      read_jitter_ms: 1.0
+      write_base_ms: 1.0
+      write_jitter_ms: 1.0
+      distribution: uniform
+  - name: mst-nested-s3-list-sim_net-large
+    backend: mst
+    profile: nested-s3
+    scale: 1000000
+    seed: 42
+    operation: list
+    op_samples: 100
+    latency:
+      read_base_ms: 1.0
+      read_jitter_ms: 1.0
+      write_base_ms: 1.0
+      write_jitter_ms: 1.0
+      distribution: uniform
+    cache:
+      target_hit_ratio: 0.9
+      size_blocks: 2000
+  - name: mst-nested-s3-put-sim_net-none
+    backend: mst
+    profile: nested-s3
+    scale: 1000000
+    seed: 42
+    operation: put
+    op_samples: 1000
+    latency:
+      read_base_ms: 1.0
+      read_jitter_ms: 1.0
+      write_base_ms: 1.0
+      write_jitter_ms: 1.0
+      distribution: uniform
+  - name: mst-nested-s3-put-sim_net-large
+    backend: mst
+    profile: nested-s3
+    scale: 1000000
+    seed: 42
+    operation: put
+    op_samples: 1000
+    latency:
+      read_base_ms: 1.0
+      read_jitter_ms: 1.0
+      write_base_ms: 1.0
+      write_jitter_ms: 1.0
+      distribution: uniform
+    cache:
+      target_hit_ratio: 0.9
+      size_blocks: 2000
+  - name: mst-flattened-get-sim_net-none
+    backend: mst
+    profile: flattened
+    scale: 1000000
+    seed: 42
+    operation: get
+    op_samples: 1000
+    latency:
+      read_base_ms: 1.0
+      read_jitter_ms: 1.0
+      write_base_ms: 1.0
+      write_jitter_ms: 1.0
+      distribution: uniform
+  - name: mst-flattened-get-sim_net-large
+    backend: mst
+    profile: flattened
+    scale: 1000000
+    seed: 42
+    operation: get
+    op_samples: 1000
+    latency:
+      read_base_ms: 1.0
+      read_jitter_ms: 1.0
+      write_base_ms: 1.0
+      write_jitter_ms: 1.0
+      distribution: uniform
+    cache:
+      target_hit_ratio: 0.9
+      size_blocks: 2000
+  - name: mst-flattened-list-sim_net-none
+    backend: mst
+    profile: flattened
+    scale: 1000000
+    seed: 42
+    operation: list
+    op_samples: 100
+    latency:
+      read_base_ms: 1.0
+      read_jitter_ms: 1.0
+      write_base_ms: 1.0
+      write_jitter_ms: 1.0
+      distribution: uniform
+  - name: mst-flattened-list-sim_net-large
+    backend: mst
+    profile: flattened
+    scale: 1000000
+    seed: 42
+    operation: list
+    op_samples: 100
+    latency:
+      read_base_ms: 1.0
+      read_jitter_ms: 1.0
+      write_base_ms: 1.0
+      write_jitter_ms: 1.0
+      distribution: uniform
+    cache:
+      target_hit_ratio: 0.9
+      size_blocks: 2000
+  - name: mst-flattened-put-sim_net-none
+    backend: mst
+    profile: flattened
+    scale: 1000000
+    seed: 42
+    operation: put
+    op_samples: 1000
+    latency:
+      read_base_ms: 1.0
+      read_jitter_ms: 1.0
+      write_base_ms: 1.0
+      write_jitter_ms: 1.0
+      distribution: uniform
+  - name: mst-flattened-put-sim_net-large
+    backend: mst
+    profile: flattened
+    scale: 1000000
+    seed: 42
+    operation: put
+    op_samples: 1000
+    latency:
+      read_base_ms: 1.0
+      read_jitter_ms: 1.0
+      write_base_ms: 1.0
+      write_jitter_ms: 1.0
+      distribution: uniform
+    cache:
+      target_hit_ratio: 0.9
+      size_blocks: 2000

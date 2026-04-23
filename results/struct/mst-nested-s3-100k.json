@@ -1,0 +1,27 @@
+loading fixture mst-nested-100000-42 ...
+sampling 500 Get calls...
+sampling 50 List calls...
+{
+  "backend": "mst",
+  "profile": "nested",
+  "scale": 100000,
+  "seed": 42,
+  "total_blocks": 792378,
+  "total_block_bytes": 522136553,
+  "block_size_p50": 537,
+  "block_size_p95": 1556,
+  "block_size_p99": 2038,
+  "block_size_max": 4122,
+  "get_samples": 500,
+  "get_depth_p50": 8,
+  "get_depth_p95": 8,
+  "get_depth_p99": 8,
+  "get_depth_max": 8,
+  "get_depth_mean": 7.692,
+  "list_samples": 50,
+  "list_blocks_p50": 260,
+  "list_blocks_p95": 260,
+  "list_blocks_p99": 260,
+  "list_blocks_mean": 260,
+  "list_limit": 1000
+}

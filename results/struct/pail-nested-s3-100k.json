@@ -1,0 +1,27 @@
+loading fixture pail-nested-100000-42 ...
+sampling 500 Get calls...
+sampling 50 List calls...
+{
+  "backend": "pail",
+  "profile": "nested",
+  "scale": 100000,
+  "seed": 42,
+  "total_blocks": 2853362,
+  "total_block_bytes": 364644624,
+  "block_size_p50": 84,
+  "block_size_p95": 435,
+  "block_size_p99": 496,
+  "block_size_max": 676,
+  "get_samples": 500,
+  "get_depth_p50": 29,
+  "get_depth_p95": 30,
+  "get_depth_p99": 31,
+  "get_depth_max": 32,
+  "get_depth_mean": 29.278,
+  "list_samples": 50,
+  "list_blocks_p50": 782,
+  "list_blocks_p95": 782,
+  "list_blocks_p99": 782,
+  "list_blocks_mean": 782,
+  "list_limit": 1000
+}

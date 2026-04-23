@@ -1,0 +1,48 @@
+STRUCTURAL METRICS
+
+fixture                              blocks  blk/key  depth_mean  depth_p99  list_blks
+mst-flattened-100k                  867,299     8.67        8.60          9        257
+mst-flattened-1m                  9,402,487     9.40        9.67         10        286
+mst-nested-s3-100k                  792,378     7.92        7.69          8        260
+mst-nested-s3-1m                 10,025,336    10.03        9.67         10        279
+pail-flattened-100k               2,853,362    28.53       29.28         31        782
+pail-flattened-1m                28,827,804    28.83       29.28         31        483
+pail-nested-s3-100k               2,853,362    28.53       29.28         31        782
+pail-nested-s3-1m                28,827,804    28.83       29.28         31        483
+
+
+LATENCY RESULTS (sim_net, no cache, p50 ms)
+
+                                           100k p50     1M p50    ratio    100k p99     1M p99
+pail-nested-s3-get                            51.25      51.24     1.00       58.26      60.53
+pail-nested-s3-list                         1364.10     848.70     0.62     1391.02     898.26
+pail-nested-s3-put                           110.36     111.38     1.01      117.65     118.99
+pail-flattened-get                            55.84      51.62     0.92       62.33      63.63
+pail-flattened-list                         1497.24     847.44     0.57     1542.50     873.40
+pail-flattened-put                           122.00     111.52     0.91      129.95     119.56
+mst-nested-s3-get                             14.99      17.14     1.14       17.66      20.05
+mst-nested-s3-list                           496.31     486.70     0.98      514.89     498.90
+mst-nested-s3-put                             29.09      35.35     1.22       35.63      41.47
+mst-flattened-get                             15.36      17.50     1.14       17.95      22.54
+mst-flattened-list                           448.27     498.63     1.11      462.42     513.51
+mst-flattened-put                             31.86      35.28     1.11       37.86      41.05
+
+
+LATENCY WITH LARGE CACHE (sim_net, p50 ms)
+
+                                           100k p50     1M p50    hr@1M
+pail-nested-s3-get                            25.02      25.05   52.19%
+pail-nested-s3-list                            1.78       1.04   99.09%
+pail-nested-s3-put                            61.07      56.06   99.97%
+pail-flattened-get                            27.62      25.08   52.19%
+pail-flattened-list                            1.79       1.47   99.09%
+pail-flattened-put                            61.35      56.31   99.97%
+mst-nested-s3-get                              4.47       7.52   55.30%
+mst-nested-s3-list                             0.71       0.66   99.09%
+mst-nested-s3-put                             14.57      17.96   99.91%
+mst-flattened-get                              4.26       7.51   56.17%
+mst-flattened-list                             0.65       0.72   99.09%
+mst-flattened-put                             16.25      18.18   99.91%
+
+Env: Go go1.26.0  None/None  CPU=Apple M3 Max  NumCPU=16
+Env (1M): Go go1.26.0  None/None  CPU=Apple M3 Max

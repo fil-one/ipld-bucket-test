@@ -1,0 +1,27 @@
+loading fixture pail-flattened-1000000-42 ...
+sampling 500 Get calls...
+sampling 50 List calls...
+{
+  "backend": "pail",
+  "profile": "flattened",
+  "scale": 1000000,
+  "seed": 42,
+  "total_blocks": 28827804,
+  "total_block_bytes": 4072469998,
+  "block_size_p50": 84,
+  "block_size_p95": 483,
+  "block_size_p99": 496,
+  "block_size_max": 641,
+  "get_samples": 500,
+  "get_depth_p50": 29,
+  "get_depth_p95": 30,
+  "get_depth_p99": 31,
+  "get_depth_max": 32,
+  "get_depth_mean": 29.282,
+  "list_samples": 50,
+  "list_blocks_p50": 483,
+  "list_blocks_p95": 483,
+  "list_blocks_p99": 483,
+  "list_blocks_mean": 483,
+  "list_limit": 1000
+}
